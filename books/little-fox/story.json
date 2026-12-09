@@ -1,0 +1,88 @@
+[
+  {
+    "id": "01-cover",
+    "title": "Little Fox, Feet on the Floor!",
+    "lines": [
+      "Little Fox,",
+      "Feet on the Floor!"
+    ],
+    "caption": "A little story about safe feet.",
+    "cue": "Tap Little Fox to begin.",
+    "action": "Begin the story",
+    "alt": "A bright tangerine-orange paper-collage fox cub in deep teal shorts waves hello with both feet planted steadily.",
+    "advance": true
+  },
+  {
+    "id": "02-chair-curious",
+    "title": "Look, a chair!",
+    "lines": [
+      "Look, a chair!",
+      "Can Little Fox climb up?"
+    ],
+    "cue": "Tap Little Fox. Wait, wait!",
+    "action": "Help Little Fox pause before climbing the chair",
+    "alt": "Little Fox stands beside a warm honey-oak wooden chair, looking up curiously with one paw hovering near the seat while both feet stay down.",
+    "advance": true
+  },
+  {
+    "id": "03-chair-feet",
+    "title": "No climbing on the chair",
+    "lines": [
+      "No climbing on the chair.",
+      "Feet on the floor!"
+    ],
+    "cue": "Tap Little Fox's feet. Stomp, stomp!",
+    "action": "Help Little Fox keep both feet on the floor",
+    "feedback": "Feet on the floor. Nice and safe!",
+    "alt": "Little Fox steps back from the wooden chair, standing tall with both feet planted firmly side-by-side and paws resting happily on its hips."
+  },
+  {
+    "id": "04-chair-sit",
+    "title": "Chairs are for sitting",
+    "lines": [
+      "Chairs are for sitting.",
+      "Bottom down, paws in lap!"
+    ],
+    "cue": "Tap the chair. Sit, sit, sit!",
+    "action": "Practice sitting safely on the chair",
+    "feedback": "Bottom on the chair. Well done!",
+    "alt": "Little Fox sits neatly and safely on the wooden chair seat with both paws resting in its lap and both legs hanging down calmly."
+  },
+  {
+    "id": "05-table-look",
+    "title": "Look! A green ball",
+    "lines": [
+      "Look! A green ball",
+      "up on the table."
+    ],
+    "cue": "Tap the green ball. It is up high!",
+    "action": "See the green ball resting on the wooden table",
+    "alt": "Little Fox stands beside a warm honey-oak wooden table, looking up curiously at a bright leaf-green speckled ball on top with both paws tucked gently against its chest.",
+    "advance": true
+  },
+  {
+    "id": "06-table-feet",
+    "title": "No climbing on the table",
+    "lines": [
+      "No climbing on the table.",
+      "Feet on the floor!"
+    ],
+    "cue": "Tap Little Fox. Say, \"Help, please!\"",
+    "action": "Help Little Fox keep feet on the floor and ask for help",
+    "feedback": "Feet on the floor! Ask a grown-up for help.",
+    "alt": "Little Fox steps back from the wooden table with the green ball on top, standing steady with both feet planted and paws tucked calmly behind its back."
+  },
+  {
+    "id": "07-hooray",
+    "title": "Hooray, Little Fox!",
+    "lines": [
+      "Sit on the chair.",
+      "Feet on the floor.",
+      "Hooray, Little Fox!"
+    ],
+    "cue": "Tap a paw for a high five!",
+    "action": "Give Little Fox a high five",
+    "feedback": "Hooray for safe little feet!",
+    "alt": "A happy tangerine-orange paper-collage fox cub in deep teal shorts raises both paws joyfully in celebration, with both feet planted steadily."
+  }
+]

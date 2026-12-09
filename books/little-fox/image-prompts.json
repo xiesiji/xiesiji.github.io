@@ -1,0 +1,49 @@
+{
+  "mode": "Built-in image-generator subagent",
+  "book": "Little Fox, Feet on the Floor!",
+  "note": "All 7 pages use flat 2D hand-painted thin tissue-paper collage on a pure #FFFFFF white background. 01-cover established the Little Fox character reference (using Little Bear's 01-hello.jpg solely for tissue-paper medium and white-margin style); 05-table-look established the honey-oak wood grain and green ball; 02-chair-curious established the matching honey-oak dining chair.",
+  "prompts": [
+    {
+      "page": 1,
+      "id": "01-cover",
+      "references": ["../little-bear/assets/01-hello.jpg (medium/texture reference only)"],
+      "prompt": "Flat 2D hand-painted thin tissue-paper collage illustration of an original upright toddler fox cub standing on a pure #FFFFFF white background. Bright tangerine-orange painted tissue-paper fur with warm dry-brush streaks and speckles, pointed triangular ears with dark charcoal-brown tips and cream inner ears, cream lower cheeks with soft orange speckles, tiny charcoal dot eyes, tiny dark-brown triangular nose, small gentle smile, cream oval belly patch, deep teal-blue collage shorts, dark charcoal-brown paws and feet (no shoes), fluffy cream-tipped tangerine tail curving left. Both feet planted steadily, one paw raised waving hello to the right, other paw relaxed at side. Square 1:1 canvas, ~74% height, ~10-12% pure white margins, no props, no floor line, no drop shadows, no text."
+    },
+    {
+      "page": 2,
+      "id": "02-chair-curious",
+      "references": ["assets/01-cover.jpg", "assets/05-table-look.jpg (wood tone reference)"],
+      "prompt": "Match exact Little Fox character from 01-cover and warm honey-oak painted wood-grain tone from 05-table-look. Pure #FFFFFF white background, 1:1 square. On the left, Little Fox stands upright on the ground baseline facing slightly right toward a warm honey-oak wooden dining chair, looking up curiously at the chair seat with one dark-brown paw hovering tentatively near the front seat edge and the other resting by its side; both feet stay down on the ground baseline. On the right, one simple sturdy honey-oak wooden dining chair (four straight legs, flat waist-height seat, backrest with two vertical slats and straight top rail). Flat 2D tissue-paper collage, no table, no green ball, no floor line, no shadows, no text."
+    },
+    {
+      "page": 3,
+      "id": "03-chair-feet",
+      "references": ["assets/01-cover.jpg", "assets/02-chair-curious.jpg"],
+      "prompt": "Match exact Little Fox character from 01-cover and exact honey-oak wooden dining chair from 02-chair-curious. Pure #FFFFFF white background, 1:1 square. Exact same wooden chair on the right. On the left, Little Fox has stepped back slightly leaving a clean white gap from the chair, facing forward toward the reader with a warm confident smile, both dark-brown feet planted firmly side-by-side on the baseline, and both dark-brown paws resting cheerfully on the waistband of its teal shorts, cream-tipped tail curving left completely inside the margin. Flat 2D tissue-paper collage, no floor line, no shadows, no text."
+    },
+    {
+      "page": 4,
+      "id": "04-chair-sit",
+      "references": ["assets/01-cover.jpg", "assets/02-chair-curious.jpg"],
+      "prompt": "Match exact Little Fox character from 01-cover and exact honey-oak wooden dining chair from 02-chair-curious. Pure #FFFFFF white background, 1:1 square. Centered: Little Fox sits neatly and safely on the honey-oak wooden chair seat (angled 3/4 front), bottom squarely on the seat, back near the slatted backrest, both dark-brown paws resting calmly in its lap, both short legs bent over the front edge with dark-brown feet dangling safely below the seat, fluffy cream-tipped tail curling out unobstructed to the left, calm pleased smile. Entire chair and fox within comfortable white margins. Flat 2D tissue-paper collage, no floor line, no shadows, no text."
+    },
+    {
+      "page": 5,
+      "id": "05-table-look",
+      "references": ["assets/01-cover.jpg"],
+      "prompt": "Match exact Little Fox character from 01-cover. Pure #FFFFFF white background, 1:1 square. On the left, Little Fox stands upright with both feet firmly planted, angled slightly right and tilting its head upward to look curiously at a bright leaf-green speckled toy ball resting high on a warm honey-oak wooden table on the right; both dark-brown paws tucked gently against its cream chest/belly. Simple sturdy honey-oak wooden table with four straight legs and flat rectangular tabletop at chest-to-shoulder height, holding only one round bright leaf-green painted tissue-paper ball with soft cream dots. Flat 2D tissue-paper collage, no floor line, no room/scenery, no text."
+    },
+    {
+      "page": 6,
+      "id": "06-table-feet",
+      "references": ["assets/01-cover.jpg", "assets/05-table-look.jpg"],
+      "prompt": "Match exact Little Fox character from 01-cover and exact honey-oak wooden table with leaf-green speckled ball on top from 05-table-look. Pure #FFFFFF white background, 1:1 square. Exact same wooden table and green ball on the right. On the left, Little Fox has stepped slightly back leaving a clean white gap from the table, facing kindly toward the reader with a calm proud smile, both dark-brown feet planted firmly side-by-side, and both arms held safely behind its back. Flat 2D tissue-paper collage, no floor line, no chair, no extra props, no text."
+    },
+    {
+      "page": 7,
+      "id": "07-hooray",
+      "references": ["assets/01-cover.jpg"],
+      "prompt": "Match exact Little Fox character from 01-cover. Pure #FFFFFF white background, 1:1 square. Little Fox alone in the center (no chair, no table, no ball, no confetti or decorations). Both dark-brown feet planted steadily slightly apart, torso tilted happily, both dark-brown paws lifted joyfully up and out to the sides in a cheerful hooray / high-five pose, cream-tipped tail swishing cheerfully left, warm delighted smile. Flat 2D tissue-paper collage, ~74% canvas height, ~10-12% margins, no floor line, no shadows, no text."
+    }
+  ]
+}

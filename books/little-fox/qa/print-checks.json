@@ -1,0 +1,50 @@
+{
+  "pages": 7,
+  "controls": 0,
+  "sheets": [
+    {
+      "overflow": false,
+      "imgOk": true,
+      "text": "Little Fox,\nFeet on the Floor!\n\nA little story about safe feet."
+    },
+    {
+      "overflow": false,
+      "imgOk": true,
+      "text": "Look, a chair!\nCan Little Fox climb up?"
+    },
+    {
+      "overflow": false,
+      "imgOk": true,
+      "text": "No climbing on the chair.\nFeet on the floor!\n\nFeet on the floor. Nice and safe!"
+    },
+    {
+      "overflow": false,
+      "imgOk": true,
+      "text": "Chairs are for sitting.\nBottom down, paws in lap!\n\nBottom on the chair. Well done!"
+    },
+    {
+      "overflow": false,
+      "imgOk": true,
+      "text": "Look! A green ball\nup on the table."
+    },
+    {
+      "overflow": false,
+      "imgOk": true,
+      "text": "No climbing on the table.\nFeet on the floor!\n\nFeet on the floor! Ask a grown-up for help."
+    },
+    {
+      "overflow": false,
+      "imgOk": true,
+      "text": "Sit on the chair.\nFeet on the floor.\nHooray, Little Fox!\n\nHooray for safe little feet!"
+    }
+  ],
+  "pdf": {
+    "pages": 7,
+    "mediaBoxes": [
+      "0 0 841.91998 594.95996"
+    ],
+    "bytes": 1146969
+  },
+  "shortcuts": 2,
+  "readerUnchanged": true
+}

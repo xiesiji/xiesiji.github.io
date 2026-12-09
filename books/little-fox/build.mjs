@@ -1,0 +1,14 @@
+import { withPrintLayout } from '../print-layout.mjs';
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+const dir = path.dirname(fileURLToPath(import.meta.url));
+const story = JSON.parse(await readFile(path.join(dir, 'story.json'), 'utf8'));
+const imageIds = [...new Set(story.flatMap(page => page.resultImage ? [page.id, page.resultImage] : [page.id]))];
+const images = Object.fromEntries(await Promise.all(imageIds.map(async id => [id, 'data:image/webp;base64,' + (await readFile(path.join(dir, 'assets', id + '.webp'))).toString('base64')])));
+const template = await readFile(path.join(dir, 'book.template.html'), 'utf8');
+const font = 'data:font/ttf;base64,' + (await readFile(path.join(dir, 'fonts', 'PatrickHand-Regular.ttf'))).toString('base64');
+const fontLicense = await readFile(path.join(dir, 'fonts', 'OFL.txt'), 'utf8');
+const html = template.replace('__STORY_DATA__', () => JSON.stringify(story)).replace('__IMAGE_DATA__', () => JSON.stringify(images)).replace('__FONT_DATA__', () => font).replace('__FONT_LICENSE__', () => fontLicense);
+await writeFile(path.join(dir, 'Little-Fox-Feet-on-the-Floor.html'), withPrintLayout(html, 'spread'));
+console.log(`Built self-contained ${story.length}-page picture book.`);
